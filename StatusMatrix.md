@@ -12,3 +12,22 @@
   ["i.txt", 1, 0, 0], // deleted, staged
 ]
 ```
+
+```
+HEAD  WORKDIR  STAGE	git status --short equivalent
+0	0	0	``
+0	0	3	AD
+0	2	0	??
+0	2	2	A
+0	2	3	AM
+1	0	0	D
+1	0	1	D
+1	0	3	MD
+1	1	0	D + ??
+1	1	1	``
+1	1	3	MM
+1	2	0	D + ??
+1	2	1	M
+1	2	2	M
+1	2	3	MM
+```
