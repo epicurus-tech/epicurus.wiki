@@ -1,4 +1,4 @@
-## StatusMatrix example
+## Statuses Example 
 ```
 [
   ["a.txt", 0, 2, 0], // new, untracked
